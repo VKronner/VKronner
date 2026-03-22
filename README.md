@@ -1,6 +1,5 @@
 <h2> Hi, I'm Victor Croner! <img src="https://media3.giphy.com/media/gYcLlBujuOmjcnNQ3t/giphy.gif?cid=790b7611c00f3da484b8d5b8693301ee6fd6ce124a9e67a7&rid=giphy.gif&ct=g" width="50"></h2>
-<p><em>Graduated in Digital Games at <a href="https://www.iesb.br">Instituto de Educação Superior de Brasília.</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30">
-</br>Programming Instructor at <a href="https://www.codebuddy.com.br">Codebuddy</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+<p><em>Graduated in Digital Games at <a href="https://www.iesb.br">Instituto de Educação Superior de Brasília.</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"> 
 </em></p>
 
 ### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
@@ -9,11 +8,11 @@
 class Vkronner:
   def __init__(self):
     self.name = "Victor Croner"
-    self.comunication = "English, Good listening and reading comprehension, but average writing."
-    self.code = ["Android Studio", "C#", "Django", "HTML5" , "JAVA", "Kotlin", "MySQL", "Node.JS", "Python", "React", "React Native", "SQLite" "VS Code"]
+    self.comunication = "English, Good at listening, reading, comprehension and writing."
+    self.code = ["JAVA", "C#", "Django", "HTML5", "Kotlin", "MySQL", "Node.JS", "Python", "React", "React Native", "SQLite" "VS Code"]
     self.projects = "Working on It"
-    self.misc = [Firebase, Unity]
-    self.welcome = "I Love Games and love Programming then. See just a simple Block coming to live is just like magic for me."
+    self.misc = [Firebase, Unity, Unreal Engine]
+    self.welcome = "I Love Games and love Programming then. Seeing just a simple Block coming to live is just like magic for me."
   def print_welcome(self):
     print(self.welcome)
     
@@ -25,14 +24,14 @@ obj.print_welcome()
 
 ### :art: Minhas ferramentas
                                                                                                          
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
@@ -53,7 +52,7 @@ obj.print_welcome()
 
 | CURSANDO                                                | URL                                                                 | CARGA HORÁRIA |
 | :---                                                    |    :----:                                                           |    :----:     |
-| Java 2022 COMPLETO: Do Zero ao Profissional + Projetos! | https://www.udemy.com/course/fundamentos-de-programacao-com-java/   | 77 horas      |
+| Java COMPLETO: Do Zero ao Profissional + Projetos!      | https://www.udemy.com/course/fundamentos-de-programacao-com-java/   | 77 horas      |
 
 </details>
 
