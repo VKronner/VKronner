@@ -53,6 +53,7 @@ obj.print_welcome()
 | CURSANDO                                                | URL                                                                 | CARGA HORÁRIA |
 | :---                                                    |    :----:                                                           |    :----:     |
 | Java COMPLETO: Do Zero ao Profissional + Projetos!      | https://www.udemy.com/course/fundamentos-de-programacao-com-java/   | 77 horas      |
+| Java COMPLETO Programação Orientada a Objetos + Projetos      | https://www.udemy.com/course/java-curso-completo/   | 54 horas      |
 
 </details>
 
