@@ -41,20 +41,21 @@ obj.print_welcome()
 <details>
 <summary>:books: Cursos </summary>
    
-| CONCLUÍDOS                                                         | URL                                                            | CARGA HORÁRIA |
-| :---                                                               |    :----:                                                      |    :----:     |
-| ----------------------------------------------------               | ----------------------------------                             | 00 horas      |
+| CONCLUÍDOS                                              | URL                                                                      | CARGA HORÁRIA |
+| :---                                                    |    :----:                                                                |    :----:     |
+| Java COMPLETO: Do Zero ao Profissional + Projetos!      | https://www.udemy.com/course/fundamentos-de-programacao-com-java/        | 77 horas      |
+| ----------------------------------------------------    | ----------------------------------                                       | 00 horas      |
   
 </details>
 
 <details>
   <summary>🌱 Aprendendo</summary>
 
-| CURSANDO                                                | URL                                                                 | CARGA HORÁRIA |
-| :---                                                    |    :----:                                                           |    :----:     |
-| Java COMPLETO: Do Zero ao Profissional + Projetos!      | https://www.udemy.com/course/fundamentos-de-programacao-com-java/   | 77 horas      |
-| Java COMPLETO Programação Orientada a Objetos + Projetos      | https://www.udemy.com/course/java-curso-completo/   | 54 horas      |
-| CompTIA Network+ (N10-009) Full Course & Practice Exam      | https://www.udemy.com/course/comptia-network-009/   | 33 horas      |
+| CURSANDO                                                      | URL                                                                 | CARGA HORÁRIA |
+| :---                                                          |    :----:                                                           |    :----:     |
+| Java COMPLETO: Do Zero ao Profissional + Projetos!            | https://www.udemy.com/course/fundamentos-de-programacao-com-java/   | 77 horas      |
+| Java COMPLETO Programação Orientada a Objetos + Projetos      | https://www.udemy.com/course/java-curso-completo/                   | 54 horas      |
+| CompTIA Network+ (N10-009) Full Course & Practice Exam        | https://www.udemy.com/course/comptia-network-009/                   | 33 horas      |
 
 </details>
 
